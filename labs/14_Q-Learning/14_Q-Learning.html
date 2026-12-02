@@ -7517,7 +7517,7 @@ a.anchor-link {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h1 id="MDP-&amp;-Q-Learning-&amp;-SARSA"><center>MDP &amp; Q-Learning &amp; SARSA</center><a class="anchor-link" href="#MDP-&amp;-Q-Learning-&amp;-SARSA">¶</a></h1><center>Shan-Hung Wu &amp; DataLab</center>
-<center>Fall 2025</center>
+<center>Fall 2026</center>
 </div>
 </div>
 </div>
@@ -7607,8 +7607,13 @@ There are two algorithms to solve the MDP problem: <strong>value iteration</stro
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <p>please install gym.</p>
-<p>commands: <strong>pip install gym==0.21.0</strong></p>
-<p>(If you cannot install the package successfully, please check your <code>pip</code> and <code>pip setuptools</code> version. You can refer to <a href="https://stackoverflow.com/questions/77124879/pip-extras-require-must-be-a-dictionary-whose-values-are-strings-or-lists-of">this</a>)</p>
+<p><code>gym==0.21.0</code> cannot be installed with the latest <code>pip</code> / <code>setuptools</code>, so please downgrade them first (tested on Python 3.11). We recommend doing this in a new virtual environment (e.g., conda / venv).</p>
+<p>commands:</p>
+<pre><code>pip install "pip&lt;24.1"
+pip install "setuptools==65.5.0" "wheel&lt;0.40"
+pip install gym==0.21.0
+</code></pre>
+<p>(For more details about this installation error, you can refer to <a href="https://stackoverflow.com/questions/77124879/pip-extras-require-must-be-a-dictionary-whose-values-are-strings-or-lists-of">this</a>)</p>
 </div>
 </div>
 </div>
@@ -8427,7 +8432,7 @@ Next, we wiil train an agent to play "Flappy Bird" game using Q-learning algorit
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="3.-Install-pygame-(1.9.6)">3. Install pygame (1.9.6)<a class="anchor-link" href="#3.-Install-pygame-(1.9.6)">¶</a></h3>
+<h3 id="3.-Install-pygame-and-moviepy">3. Install pygame and moviepy<a class="anchor-link" href="#3.-Install-pygame-and-moviepy">¶</a></h3>
 </div>
 </div>
 </div>
@@ -8438,7 +8443,8 @@ Next, we wiil train an agent to play "Flappy Bird" game using Q-learning algorit
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<p>command: <strong>pip install pygame</strong></p>
+<p>command: <strong>pip install pygame "moviepy&lt;2"</strong></p>
+<p>(<code>moviepy</code> 2.x removed <code>moviepy.editor</code>, which is used in the code below, so please install <code>moviepy</code> 1.x.)</p>
 </div>
 </div>
 </div>
@@ -9432,8 +9438,6 @@ Moviepy - video ready __temp__.mp4
 <li>Please make sure that TA can access your google drive!!!</li>
 <li>If the TA cannot access the file, you will receive a score of 0 for this lab.</li>
 </ul>
-</li>
-<li><p>Deadline: 2025-12-03(Wed) 23:59.</p>
 </li>
 </ul>
 </div>
